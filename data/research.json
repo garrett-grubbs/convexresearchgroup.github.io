@@ -1,5 +1,16 @@
 [
  {
+  "file": "Morning Note December 4 CRG.pdf",
+  "href": "notes/Morning%20Note%20December%204%20CRG.pdf",
+  "type": "morning-note",
+  "typeLabel": "Morning Note",
+  "date": "2026-12-04",
+  "title": "Morning Note: December 4",
+  "summary": "A WSJ report that OpenAI's revenue is 20% below plan sinks Nasdaq futures 2.6% into payrolls, with claims at a 1969 low and a December hike locked in.",
+  "tag": "Macro",
+  "thumb": "notes/thumbs/Morning%20Note%20December%204%20CRG.webp"
+ },
+ {
   "file": "Morning Note December 3 CRG.pdf",
   "href": "notes/Morning%20Note%20December%203%20CRG.pdf",
   "type": "morning-note",
