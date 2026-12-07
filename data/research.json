@@ -1,5 +1,16 @@
 [
  {
+  "file": "Morning Note December 7 CRG.pdf",
+  "href": "notes/Morning%20Note%20December%207%20CRG.pdf",
+  "type": "morning-note",
+  "typeLabel": "Morning Note",
+  "date": "2026-12-07",
+  "title": "Morning Note: December 7",
+  "summary": "Payrolls fall 6k and the 10Y drops 7bp to 5.01%, yet Nvidia's 10-Q delay sinks tech 3.76% with a 25bp Fed hike still locked for Wednesday.",
+  "tag": "Macro",
+  "thumb": "notes/thumbs/Morning%20Note%20December%207%20CRG.webp"
+ },
+ {
   "file": "Morning Note December 4 CRG.pdf",
   "href": "notes/Morning%20Note%20December%204%20CRG.pdf",
   "type": "morning-note",
