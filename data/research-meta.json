@@ -132,5 +132,9 @@
   "Morning Note December 4 CRG.pdf": {
     "summary": "A WSJ report that OpenAI's revenue is 20% below plan sinks Nasdaq futures 2.6% into payrolls, with claims at a 1969 low and a December hike locked in.",
     "tag": "Macro"
+  },
+  "Morning Note December 7 CRG.pdf": {
+    "summary": "Payrolls fall 6k and the 10Y drops 7bp to 5.01%, yet Nvidia's 10-Q delay sinks tech 3.76% with a 25bp Fed hike still locked for Wednesday.",
+    "tag": "Macro"
   }
 }
