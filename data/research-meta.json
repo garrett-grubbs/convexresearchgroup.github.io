@@ -140,5 +140,9 @@
   "Morning Note December 8 CRG.pdf": {
     "summary": "Futures bounce into the FOMC after Monday's AI selloff spread from chips into industrials, with the 10Y near 5% and a 25bp hike about 95% priced.",
     "tag": "Macro"
+  },
+  "Morning Note December 9 CRG.pdf": {
+    "summary": "Fed day: a 25bp hike is 94.9% priced, 2s10s at 18bp and real yields up 26bp in a month, as Nvidia's 10-Q deadline and Broadcom test AI.",
+    "tag": "Rates"
   }
 }
